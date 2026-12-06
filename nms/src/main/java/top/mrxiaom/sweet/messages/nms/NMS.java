@@ -39,7 +39,7 @@ public class NMS {
             loaded = true;
         } catch (Throwable ignored) {
             String[] split = nmsVersion.split("_", 3);
-            if (split.length == 3) {
+            if (split.length >= 3) {
                 String rootVersion = split[0] + "_" + split[1];
                 if (!rootVersion.equals(nmsVersion)) {
                     return tryLoadNMS(rootVersion);
